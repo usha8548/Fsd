@@ -290,3 +290,9 @@ router.post('/login', async function(req, res) {
 });
 
 module.exports = router;
+
+
+
+
+netstat -ano | findstr :3000
+taskkill /PID <PID> /F
